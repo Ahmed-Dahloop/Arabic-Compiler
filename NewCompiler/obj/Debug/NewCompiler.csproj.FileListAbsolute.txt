@@ -1,0 +1,10 @@
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\bin\Debug\NewCompiler.exe
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\bin\Debug\NewCompiler.exe.config
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\obj\Debug\NewCompiler.csproj.AssemblyReference.cache
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\obj\Debug\NewCompiler.Form1.resources
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\obj\Debug\NewCompiler.Properties.Resources.resources
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\obj\Debug\NewCompiler.csproj.GenerateResource.cache
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\obj\Debug\NewCompiler.csproj.CoreCompileInputs.cache
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\obj\Debug\NewCompiler.exe
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\obj\Debug\NewCompiler.pdb
+C:\Users\Nima\source\repos\NewCompiler\NewCompiler\bin\Debug\NewCompiler.pdb
